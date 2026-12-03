@@ -23,18 +23,6 @@ I build web applications and REST APIs, with a focus on clear architecture and r
   <img src="https://img.shields.io/badge/Prisma-2D3748?style=for-the-badge&logo=prisma&logoColor=white" alt="Prisma" />
 </p>
 
-## Current focus
-
-- Contributing to [DinoTech Kit](https://github.com/dinotechdev/dinotech-kit), a reusable web platform built with Next.js and NestJS.
-- Integrating Supabase Auth with REST APIs, PostgreSQL, Prisma, and role-based access control.
-
-## Featured project
-
-[**DinoTech Kit**](https://github.com/dinotechdev/dinotech-kit)  
-A reusable engineering starter kit with a Next.js frontend, NestJS API, PostgreSQL, Prisma, authentication, and RBAC.
-
-## Contribution activity
-
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/duyhoang17204/duyhoang17204/output/github-contribution-grid-snake-dark.svg" />
   <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/duyhoang17204/duyhoang17204/output/github-contribution-grid-snake.svg" />
